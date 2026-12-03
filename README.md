@@ -1,0 +1,27 @@
+<h1 align="center">YouTube Hold Lock</h1>
+
+<p align="center">Hold for 2x. Drag down to keep it.</p>
+
+<p align="center">
+  <a href="https://github.com/AugusDogus/youtube-hold-lock/releases/latest">Download</a> ·
+  <a href="docs/development.md">Development</a>
+</p>
+
+A [Morphe](https://github.com/MorpheApp/morphe-manager) patch that brings X's press-and-hold speed gesture to YouTube videos and Shorts:
+
+- **Hold** the video to play at 2x (or your Morphe tap-and-hold speed). A round **2x** badge appears at the top.
+- **Drag down** while holding. A ring fills around the badge, closing at 100dp, with a tick when it closes.
+- **Let go with a full ring** to keep the speed. The badge briefly shows a lock, then fades. The lock carries over to the next videos or Shorts.
+- **Hold again and let go before the ring fills** to unlock and go back to the earlier speed. Picking a speed in the speed menu also ends the lock.
+
+Sizes, colors, springs, haptics and the 100dp lock distance follow X 12.41.0. Text uses the system font, and the lock icon is Material's.
+
+## Install
+
+1. Download the `.mpp` from the [latest release](https://github.com/AugusDogus/youtube-hold-lock/releases/latest).
+2. In Morphe, open **Sources → Add → Local** and select the `.mpp`.
+3. Select YouTube, enable **Hold lock**, and **disable Morphe's Hold gesture** patch, which handles the same long press. Patch and install.
+
+Tested with **YouTube 21.47.483** and **Morphe Patches 2.5.0-dev.8** on Android 17 (Pixel 8 Pro). It depends on Morphe's playback speed patches, which are on by default.
+
+Independent from the Morphe project. [GPL-3.0-or-later](LICENSE), with the Morphe [NOTICE](NOTICE) for the adapted parts.
