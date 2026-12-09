@@ -30,6 +30,6 @@ Sizes, colors, springs, haptics and the 100dp lock distance follow X 12.41.0. Te
 2. In Morphe, open **Sources → Add → Local** and select the `.mpp`.
 3. Select YouTube, enable **Hold lock**, and **disable Morphe's Hold gesture** patch, which handles the same long press. Patch and install.
 
-Tested with **YouTube 21.47.483** and **Morphe Patches 2.5.0-dev.8** on Android 17 (Pixel 8 Pro). It depends on Morphe's playback speed patches, which are on by default.
+Tested with **YouTube 21.47.483** on **Morphe Patches 2.5.0-dev.8** (Pixel 8 Pro, Android 17) and **2.6.0-dev.7** (Android 16 emulator). It depends on Morphe's playback speed patches, which are on by default.
 
 Independent from the Morphe project. [GPL-3.0-or-later](LICENSE), with the Morphe [NOTICE](NOTICE) for the adapted parts.

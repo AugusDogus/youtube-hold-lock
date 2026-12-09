@@ -2,10 +2,10 @@
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 mkdir -p deps
-dependency=deps/morphe-desktop-2.5.0-all.jar
+dependency=deps/morphe-desktop-2.6.3-all.jar
 if [[ ! -f "$dependency" ]]; then
   curl --fail --location --retry 3 \
-    https://github.com/MorpheApp/morphe-desktop/releases/download/v2.5.0/morphe-desktop-2.5.0-all.jar \
+    https://github.com/MorpheApp/morphe-desktop/releases/download/v2.6.3/morphe-desktop-2.6.3-all.jar \
     --output "$dependency"
 fi
-echo 'd64bb96a1a1e831225783787e1fedf5df6e3a61a9022c86d1a542432c97046be  deps/morphe-desktop-2.5.0-all.jar' | sha256sum --check
+echo '21f8c7a3f92a809d1d0f1927e6cd132eb3c0b5cc044341f55a3892ae90254628  deps/morphe-desktop-2.6.3-all.jar' | sha256sum --check

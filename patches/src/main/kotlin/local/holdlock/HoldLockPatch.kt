@@ -142,7 +142,7 @@ val holdLockPatch = bytecodePatch(
             "5aad2bee6db95d17e05a08d7d1e64c10a1511879154483916b6ae6c7fd9cb0c6",
             "3d7a1223019aa39d9ea0e3436ab7c0896bfb4fb679f4de5fe7c23f326c8f994a",
         ),
-        targets = listOf(AppTarget(version = "21.47.483")),
+        targets = listOf("21.47.483", "21.47.484", "21.49.124").map { AppTarget(version = it) },
     ))
 
     dependsOn(resourcePatch {

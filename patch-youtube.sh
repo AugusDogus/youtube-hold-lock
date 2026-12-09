@@ -12,5 +12,5 @@ fi
 # Morphe's Hold gesture handles the same long press, so it is left out.
 java -Xmx2g -jar deps/morphe-desktop-2.5.0-all.jar patch \
   --patches "$1" --disable 'Hold gesture' \
-  --patches patches/build/libs/youtube-hold-lock-1.0.0.mpp \
+  --patches patches/build/libs/youtube-hold-lock-1.0.1.mpp \
   --unsigned --out "$3" "$2"

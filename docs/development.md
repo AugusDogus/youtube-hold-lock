@@ -12,7 +12,7 @@ Requires JDK 21, Android SDK platform 36, `curl`, and `sha256sum`. Set `ANDROID_
 
 The patch script applies Morphe's patches without its Hold gesture, plus this bundle, and writes an **unsigned APK**. It never installs anything and refuses to overwrite an existing output. Use Morphe Manager to patch, sign and install on a phone.
 
-Morphe Desktop 2.5.0 supplies the Patcher 2.7 API at build time. The extension also calls Morphe's own extension classes that are already in the patched app (`VideoInformation`, `CustomPlaybackSpeedPatch`, `RememberPlaybackSpeedPatch`, `PlayerType`, `ShortsPlayerState`, `Utils`). It compiles against small stubs of them in `extension/src/stubs`, which are not packaged.
+Morphe Desktop 2.6.3 supplies the Patcher 2.8 API at build time. The extension also calls Morphe's own extension classes that are already in the patched app (`VideoInformation`, `CustomPlaybackSpeedPatch`, `RememberPlaybackSpeedPatch`, `PlayerType`, `ShortsPlayerState`, `Utils`). It compiles against small stubs of them in `extension/src/stubs`, which are not packaged.
 
 ## Releases
 

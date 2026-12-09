@@ -2,7 +2,7 @@ plugins { kotlin("jvm") }
 
 val androidSdk = providers.environmentVariable("ANDROID_HOME")
     .orElse("${System.getProperty("user.home")}/Android/Sdk")
-val cli = rootProject.file("deps/morphe-desktop-2.5.0-all.jar")
+val cli = rootProject.file("deps/morphe-desktop-2.6.3-all.jar")
 val d8 = configurations.create("d8")
 
 kotlin { jvmToolchain(21); compilerOptions { jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11 } }
@@ -25,7 +25,7 @@ tasks.jar {
         "Description" to "Hold for 2x with drag-down lock, like X",
         "Version" to project.version,
         "License" to "GPL-3.0-or-later",
-        "Patcher-Version" to "2.7.0",
+        "Patcher-Version" to "2.8.2",
     )
     from(files("../LICENSE", "../NOTICE")) { into("META-INF") }
 }
