@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="docs/media/demo.mp4">
-    <img src="docs/media/demo.avif" width="540" alt="Demo on Big Buck Bunny: a finger holds the video and a round 2x badge appears at the top with the hint Swipe down to lock. A short drag down fills a white ring around the badge. On release the badge shows a lock icon next to 2x, then fades while the video keeps playing at 2x. Holding again shows the badge, and letting go before the ring fills returns the video to normal speed.">
+    <img src="docs/media/demo.avif" width="560" alt="Demo on Big Buck Bunny: a finger holds the video and a round 2x badge appears at the top with the hint Swipe down to lock. A short drag down fills a white ring around the badge. On release the badge shows a lock icon next to 2x, then fades while the video keeps playing at 2x. Holding again shows the badge, and letting go before the ring fills returns the video to normal speed.">
   </a>
 </p>
 
