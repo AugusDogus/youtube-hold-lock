@@ -8,12 +8,12 @@
 </p>
 
 <p align="center">
-  <a href="docs/media/demo.mp4">
+  <a href="https://augusdogus.github.io/youtube-hold-lock/media/demo.mp4">
     <img src="docs/media/demo.avif" width="560" alt="Demo on Big Buck Bunny: a finger holds the video and a round 2x badge appears at the top with the hint Swipe down to lock. A short drag down fills a white ring around the badge. On release the badge shows a lock icon next to 2x, then fades while the video keeps playing at 2x. Holding again shows the badge, and letting go before the ring fills returns the video to normal speed.">
   </a>
 </p>
 
-<p align="center"><sub>Recorded on an Android emulator with <a href="https://peach.blender.org/">Big Buck Bunny</a> (CC BY 3.0, Blender Foundation). <a href="docs/media/demo.mp4">Play the 1080p60 MP4</a></sub></p>
+<p align="center"><sub>Recorded on an Android emulator with <a href="https://peach.blender.org/">Big Buck Bunny</a> (CC BY 3.0, Blender Foundation). <a href="https://augusdogus.github.io/youtube-hold-lock/media/demo.mp4">Play the 1080p60 MP4</a></sub></p>
 
 A [Morphe](https://github.com/MorpheApp/morphe-manager) patch that brings X's press-and-hold speed gesture to YouTube videos and Shorts:
 
